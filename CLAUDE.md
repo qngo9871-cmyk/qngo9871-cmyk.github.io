@@ -16,4 +16,5 @@ Marketing site for Q's iPhone / Apple Watch apps. Repo qngo9871-cmyk/qngo9871-cm
 Add its entry to data/apps.json (fetch details from https://itunes.apple.com/lookup?id=<id>&country=us, privacy/support from ASC), add icon + shots, build, push. When its Short is live, set `short`, build, push. Use https://qngo9871-cmyk.github.io/apps/<slug>/ as the app's Marketing URL in App Store Connect at its next submission.
 
 ## Current State (2026-12-13)
+- FAQ: data/faq.json (4 Q&As per app, facts only from the App Store description, no prices; rendered as a "Questions" section + FAQPage JSON-LD).
 - Live: home + 15 app pages. No Shorts embedded yet (app Shorts upload after the 4 book Shorts; the hourly YouTube job sets `short` and rebuilds).
