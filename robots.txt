@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qngo9871-cmyk.github.io/sitemap.xml
