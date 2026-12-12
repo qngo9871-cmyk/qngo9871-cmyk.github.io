@@ -26,6 +26,7 @@ CAT_BLURB = {
 
 E = html.escape
 apps = json.load(open(os.path.join(ROOT, "data", "apps.json")))
+FAQ = json.load(open(os.path.join(ROOT, "data", "faq.json")))
 
 
 def clean(t):
@@ -148,6 +149,14 @@ def app_page(a):
             },
         ],
     }
+    faq = FAQ.get(a["slug"], [])
+    if faq:
+        ld["@graph"].append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in faq]})
+    faq_html = ""
+    if faq:
+        faq_html = '<section class="faq"><h2>Questions</h2>' + "".join(
+            f"<details><summary>{E(q)}</summary><p>{E(ans)}</p></details>" for q, ans in faq) + "</section>"
     extra = '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n"
     shots = "".join(
         f'<img src="{SITE}img/{a["slug"]}/{s}" alt="{E(a["short_name"])} screenshot {i+1}" loading="lazy">'
@@ -175,6 +184,7 @@ def app_page(a):
 <div class="shots{' watch' if a['watch'] else ''}">{shots}</div>
 {short}
 <section class="desc">{desc_html(a['description'])}</section>
+{faq_html}
 <div class="buy-again">{buy}</div>
 <p class="legal"><a href="{a['support']}">Support</a> · <a href="{a['privacy']}">Privacy policy</a></p>
 {more_html}
