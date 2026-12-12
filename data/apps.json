@@ -356,7 +356,7 @@
   "url": "https://apps.apple.com/us/app/id6762417419",
   "privacy": "https://qngo9871-cmyk.github.io/mactap-site/privacy.html",
   "support": "https://qngo9871-cmyk.github.io/mactap-site/support.html",
-  "mac": true,
+  "mac": false,
   "watch": false,
   "short": null,
   "shots": [

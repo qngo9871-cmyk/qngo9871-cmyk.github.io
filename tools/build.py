@@ -21,7 +21,7 @@ CAT_BLURB = {
     "Mindfulness & Sleep": "Quiet tools for attention, anxiety and sleep, many on Apple Watch.",
     "Games": "Traditional board games with a strong computer opponent.",
     "Travel & Outdoors": "Stories and timing for the road, the coast and the water.",
-    "Mac": "Small, sharp utilities for the Mac.",
+    "Mac": "Control your Mac from your iPhone or Apple Watch.",
 }
 
 E = html.escape
@@ -72,7 +72,7 @@ def buy_label(a):
 
 def price_note(a):
     if a["price"]:
-        return f"{a['formatted_price']} one-time · 7-day free trial"
+        return f"{a['formatted_price']} on the App Store"
     return "Free to download"
 
 
