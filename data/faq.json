@@ -88,5 +88,11 @@
   ["What can I control?", "More than 50 commands: sleep, lock, restart, volume, media playback, launching apps, emptying the Trash, checking battery and disk space, your Apple Music playlists and 23 internet radio stations."],
   ["Does it work on Apple Watch?", "Yes. Apple Watch is the main interface, with every command a single tap. The iPhone app gives you the full command library."],
   ["Is it secure?", "Commands go straight from your device to your Mac through an encrypted tunnel, with no third-party servers, analytics or tracking. Your SSH key stays in the iOS Keychain."]
+ ],
+ "quinn-path-daily": [
+  ["Where do the passages come from?", "Every passage is the author's own, drawn from Quinn Path's books: Forty-Three Days of Fire, Morning Coffee, and Notes from the Cushion and the Kitchen Table."],
+  ["Is there a widget?", "Yes. A Home and Lock Screen widget shows the day's passage, and a gentle notification can arrive at a time you choose."],
+  ["Does it need an account or the internet?", "No. There are no accounts, no tracking and no ads, and it works entirely offline."],
+  ["Can I keep the passages I like?", "Yes. Save the ones that stay with you, and follow a quiet link to the book a passage came from if you want the fuller account."]
  ]
 }

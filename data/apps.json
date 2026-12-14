@@ -366,5 +366,30 @@
    "4.jpg",
    "5.jpg"
   ]
+ },
+ {
+  "slug": "quinn-path-daily",
+  "id": "6777953466",
+  "category": "Mindfulness & Sleep",
+  "name": "Quinn Path Daily",
+  "short_name": "Quinn Path Daily",
+  "subtitle": "A passage a day to sit with",
+  "description": "A passage a day, drawn from Quinn Path's books — Forty-Three Days of Fire, Morning Coffee, and Notes from the Cushion and the Kitchen Table.\n\nNot another feed of borrowed quotes. Every passage here is the author's own — a single, self-contained thought from the books, chosen because it stands on its own: something to wake up to, sit with for a moment, and carry into the day.\n\n- One passage each morning\n- A Home and Lock Screen widget, so it's there when you turn on your phone\n- A gentle notification at a time you choose\n- Save the ones that stay with you\n- When a passage resonates, a quiet link to the book it came from — there if you want the fuller account, never in the way\n\nNo accounts. No tracking. No ads. Works entirely offline. Free, because its only purpose is to keep good words close — on the cushion, at the kitchen table, in the ordinary middle of a day.\n\nFor readers of contemplative practice — meditation, mindfulness, vipassana, the slow daily work of staying present — and for anyone who'd like one steady, unhurried thing each morning.",
+  "price": 0.0,
+  "formatted_price": "Free",
+  "genre": "Lifestyle",
+  "url": "https://apps.apple.com/us/app/id6777953466",
+  "privacy": "https://qngo9871-cmyk.github.io/quinnpathdaily-legal/privacy.html",
+  "support": "https://qngo9871-cmyk.github.io/quinnpathdaily-legal/support.html",
+  "mac": false,
+  "watch": false,
+  "short": null,
+  "shots": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg",
+   "4.jpg",
+   "5.jpg"
+  ]
  }
 ]
