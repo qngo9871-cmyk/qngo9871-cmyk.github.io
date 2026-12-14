@@ -1,98 +1,344 @@
 {
  "surfpick": [
-  ["How does SurfPick choose where to surf?", "It finds the surf breaks nearest you, checks live swell, wind and tide at each one, and ranks them. The best bet sits at the top with a simple green, amber or red rating, so you can decide from the car."],
-  ["Does SurfPick work when I'm travelling?", "Yes. That's when it helps most. Its database covers more than 700 checked surf spots worldwide, including breaks such as Cloudbreak, Anchor Point, Teahupo'o, Raglan and Aileens, so it points you to a genuine break even on a coastline you've never seen."],
-  ["Can I ask Siri for a surf check?", "Yes. Say \"Hey Siri, Surf Pick surf check\" and it reads out your best nearby break, hands-free."],
-  ["Where does the surf data come from?", "Live conditions come from Open-Meteo. SurfPick is a planning aid, so always check the surf and your own ability before you paddle out."]
+  [
+   "How does SurfPick choose where to surf?",
+   "It finds the surf breaks nearest you, checks live swell, wind and tide at each one, and ranks them. The best bet sits at the top with a simple green, amber or red rating, so you can decide from the car."
+  ],
+  [
+   "Does SurfPick work when I'm travelling?",
+   "Yes. That's when it helps most. Its database covers more than 700 checked surf spots worldwide, including breaks such as Cloudbreak, Anchor Point, Teahupo'o, Raglan and Aileens, so it points you to a genuine break even on a coastline you've never seen."
+  ],
+  [
+   "Can I ask Siri for a surf check?",
+   "Yes. Say \"Hey Siri, Surf Pick surf check\" and it reads out your best nearby break, hands-free."
+  ],
+  [
+   "Where does the surf data come from?",
+   "Live conditions come from Open-Meteo. SurfPick is a planning aid, so always check the surf and your own ability before you paddle out."
+  ]
  ],
  "surf-near-me": [
-  ["What does Surf Near Me show on my Apple Watch?", "The surf break closest to you with wave height, swell period, wind and its direction, a 24-hour tide graph, and a single green, amber or red call on whether it's worth paddling out."],
-  ["Do I need to know the local breaks?", "No. It checks a worldwide database of more than 700 verified surf spots and finds the real break nearest you, wherever you are."],
-  ["Can I see more than one break?", "Yes. Turn the Digital Crown to move through the breaks around you, ranked along the coast. You can also set a home break and jump straight to it."],
-  ["Is there a forecast?", "Yes, a 7-day outlook with the best window for today and an hour-by-hour trend."]
+  [
+   "What does Surf Near Me show on my Apple Watch?",
+   "The surf break closest to you with wave height, swell period, wind and its direction, a 24-hour tide graph, and a single green, amber or red call on whether it's worth paddling out."
+  ],
+  [
+   "Do I need to know the local breaks?",
+   "No. It checks a worldwide database of more than 700 verified surf spots and finds the real break nearest you, wherever you are."
+  ],
+  [
+   "Can I see more than one break?",
+   "Yes. Turn the Digital Crown to move through the breaks around you, ranked along the coast. You can also set a home break and jump straight to it."
+  ],
+  [
+   "Is there a forecast?",
+   "Yes, a 7-day outlook with the best window for today and an hour-by-hour trend."
+  ]
  ],
  "fence-ai": [
-  ["How do I see a new fence on my own yard?", "Take a photo of your yard, brush along the line where the fence will go, and pick a style. Fence AI shows a photorealistic preview in seconds."],
-  ["Will it change my house or garden in the photo?", "No. Only the fence area changes. Your house, lawn, plants and sky stay exactly as they were in your photo."],
-  ["Which fence styles can I try?", "Fourteen styles, including cedar privacy, white vinyl, black aluminium, horizontal slat, board-on-board, white picket, shadowbox, chain-link, split-rail, composite and wrought iron, in a range of materials and colours."],
-  ["Can I compare fence styles?", "Yes. Try as many looks as you like on the same photo, compare them side by side, then show the one you like to your fence builder."]
+  [
+   "How do I see a new fence on my own yard?",
+   "Take a photo of your yard, brush along the line where the fence will go, and pick a style. Fence AI shows a photorealistic preview in seconds."
+  ],
+  [
+   "Will it change my house or garden in the photo?",
+   "No. Only the fence area changes. Your house, lawn, plants and sky stay exactly as they were in your photo."
+  ],
+  [
+   "Which fence styles can I try?",
+   "Fourteen styles, including cedar privacy, white vinyl, black aluminium, horizontal slat, board-on-board, white picket, shadowbox, chain-link, split-rail, composite and wrought iron, in a range of materials and colours."
+  ],
+  [
+   "Can I compare fence styles?",
+   "Yes. Try as many looks as you like on the same photo, compare them side by side, then show the one you like to your fence builder."
+  ]
  ],
  "poolglow": [
-  ["How can I see my pool with a new finish before resurfacing?", "Take a photo of your pool, brush over the water and pick a finish. PoolGlow shows your own pool with the new interior colour in seconds, with realistic reflections and sunlight."],
-  ["Which pool finishes are included?", "Eight designer finishes: Sapphire, Caribbean, Lagoon, Midnight, Slate, Emerald, Crystal and Onyx black."],
-  ["Does it change the rest of my yard?", "No. Only the water changes. Your deck, coping, tiles, plants and house stay exactly as they are in your photo."],
-  ["Does it work on any pool shape?", "Yes: in-ground, kidney, lap and plunge pools."]
+  [
+   "How can I see my pool with a new finish before resurfacing?",
+   "Take a photo of your pool, brush over the water and pick a finish. PoolGlow shows your own pool with the new interior colour in seconds, with realistic reflections and sunlight."
+  ],
+  [
+   "Which pool finishes are included?",
+   "Eight designer finishes: Sapphire, Caribbean, Lagoon, Midnight, Slate, Emerald, Crystal and Onyx black."
+  ],
+  [
+   "Does it change the rest of my yard?",
+   "No. Only the water changes. Your deck, coping, tiles, plants and house stay exactly as they are in your photo."
+  ],
+  [
+   "Does it work on any pool shape?",
+   "Yes: in-ground, kidney, lap and plunge pools."
+  ]
  ],
  "trueroom": [
-  ["What is virtual staging?", "Adding furniture and décor to a photo of an empty room so buyers can picture the space. TrueRoom stages a room in one of seven styles: Modern, Scandi, Coastal, Mid-century, Farmhouse, Minimal or Luxe."],
-  ["Can TrueRoom remove furniture from a photo?", "Yes. Brush over the furniture and TrueRoom erases it, shadows included, and rebuilds the floor and walls behind it. You can empty a room and then stage it."],
-  ["Will it change the walls, windows or floor?", "No. Everything outside the area you brush is your original photo, unchanged, so the photo still honestly represents the property."],
-  ["Is it suitable for real-estate listings?", "Yes. Every edited image is labelled and your original photo is kept alongside it, to help you stay within MLS and real-estate disclosure rules. Photos are never stored or used to train AI."]
+  [
+   "What is virtual staging?",
+   "Adding furniture and décor to a photo of an empty room so buyers can picture the space. TrueRoom stages a room in one of seven styles: Modern, Scandi, Coastal, Mid-century, Farmhouse, Minimal or Luxe."
+  ],
+  [
+   "Can TrueRoom remove furniture from a photo?",
+   "Yes. Brush over the furniture and TrueRoom erases it, shadows included, and rebuilds the floor and walls behind it. You can empty a room and then stage it."
+  ],
+  [
+   "Will it change the walls, windows or floor?",
+   "No. Everything outside the area you brush is your original photo, unchanged, so the photo still honestly represents the property."
+  ],
+  [
+   "Is it suitable for real-estate listings?",
+   "Yes. Every edited image is labelled and your original photo is kept alongside it, to help you stay within MLS and real-estate disclosure rules. Photos are never stored or used to train AI."
+  ]
  ],
  "meditation-anchor": [
-  ["How does Meditation Anchor help me stay focused?", "It plays a soft tick on each predicted out-breath and a distinct bell every eighth breath. The tick gives your attention something to come back to, and the bell tells you where you are in the count."],
-  ["How does it learn my breathing?", "Tap four times in time with your out-breaths. The app learns your tempo and follows it, and you can double-tap to recalibrate as your breath slows."],
-  ["Is this a guided meditation app?", "No. There's no narration, music or streaks. It's built around the traditional practice of breath-counting (gaṇanā), and you can set the cycle bell to 4, 8, 10 or 21 breaths to match your tradition."],
-  ["Is it for beginners or experienced meditators?", "Both. Beginners get a steady anchor for a wandering mind; experienced meditators can turn off drift and use it as a clean concentration tool for long sits and retreats."]
+  [
+   "How does Meditation Anchor help me stay focused?",
+   "It plays a soft tick on each predicted out-breath and a distinct bell every eighth breath. The tick gives your attention something to come back to, and the bell tells you where you are in the count."
+  ],
+  [
+   "How does it learn my breathing?",
+   "Tap four times in time with your out-breaths. The app learns your tempo and follows it, and you can double-tap to recalibrate as your breath slows."
+  ],
+  [
+   "Is this a guided meditation app?",
+   "No. There's no narration, music or streaks. It's built around the traditional practice of breath-counting (gaṇanā), and you can set the cycle bell to 4, 8, 10 or 21 breaths to match your tradition."
+  ],
+  [
+   "Is it for beginners or experienced meditators?",
+   "Both. Beginners get a steady anchor for a wandering mind; experienced meditators can turn off drift and use it as a clean concentration tool for long sits and retreats."
+  ]
  ],
  "way-of-insight": [
-  ["How does Way of Insight teach meditation?", "Step by step, using the method from the book Way of Insight, learned from two Burmese teachers in Myanmar's forest monasteries. Concentration comes first and insight after, with each step only a little harder than the last."],
-  ["What will I practise?", "A short preliminary, then Metta (loving-kindness), then the five stages of Mindfulness of Breathing, and finally insight practice, watching sensations and thoughts arise and pass."],
-  ["How long are the sittings?", "Seven programs take you from two minutes to about an hour. The app tells you what each day's sitting holds and guides you through it with bells and short on-screen reminders."],
-  ["How do I know when to move to the next step?", "After each sitting a brief check-in asks how sure you feel and which hindrance held you up, shows the remedy, and suggests whether to move up, stay or step back."]
+  [
+   "How does Way of Insight teach meditation?",
+   "Step by step, using the method from the book Way of Insight, learned from two Burmese teachers in Myanmar's forest monasteries. Concentration comes first and insight after, with each step only a little harder than the last."
+  ],
+  [
+   "What will I practise?",
+   "A short preliminary, then Metta (loving-kindness), then the five stages of Mindfulness of Breathing, and finally insight practice, watching sensations and thoughts arise and pass."
+  ],
+  [
+   "How long are the sittings?",
+   "Seven programs take you from two minutes to about an hour. The app tells you what each day's sitting holds and guides you through it with bells and short on-screen reminders."
+  ],
+  [
+   "How do I know when to move to the next step?",
+   "After each sitting a brief check-in asks how sure you feel and which hindrance held you up, shows the remedy, and suggests whether to move up, stay or step back."
+  ]
  ],
  "cue": [
-  ["How does Cue know when I'm getting anxious?", "Your Apple Watch reads heart rate, heart-rate variability and breathing rate. Cue learns your own resting baseline over the first week and steps in when your body drifts above it."],
-  ["What happens when Cue is triggered?", "It plays a short grounding cue of 15 to 45 seconds through your AirPods, such as 5-4-3-2-1 sensory anchoring or paced breathing. Without headphones it gives a gentle haptic and a card to glance at."],
-  ["Do I have to open the app?", "No. Cue runs in the background and only speaks up when your body shows you're activated, at most once every thirty minutes and five times a day."],
-  ["Is my health data private?", "Yes. Heart and breathing data stay on your iPhone and Apple Watch. There's no account, no sync and no cloud analytics."]
+  [
+   "How does Cue know when I'm getting anxious?",
+   "Your Apple Watch reads heart rate, heart-rate variability and breathing rate. Cue learns your own resting baseline over the first week and steps in when your body drifts above it."
+  ],
+  [
+   "What happens when Cue is triggered?",
+   "It plays a short grounding cue of 15 to 45 seconds through your AirPods, such as 5-4-3-2-1 sensory anchoring or paced breathing. Without headphones it gives a gentle haptic and a card to glance at."
+  ],
+  [
+   "Do I have to open the app?",
+   "No. Cue runs in the background and only speaks up when your body shows you're activated, at most once every thirty minutes and five times a day."
+  ],
+  [
+   "Is my health data private?",
+   "Yes. Heart and breathing data stay on your iPhone and Apple Watch. There's no account, no sync and no cloud analytics."
+  ]
  ],
  "nightease": [
-  ["How does NightEase detect a nightmare?", "Your Apple Watch watches for the pattern a bad dream often leaves: a climbing heart rate and a stirring body. When it appears, NightEase responds with a gentle haptic."],
-  ["Will it wake me or my partner?", "It's designed not to. The response is a subtle tap on your wrist, often enough to ease you through the moment without fully waking you, and no phone sound is needed."],
-  ["What do I need?", "An iPhone with iOS 17 or later, paired with an Apple Watch running watchOS 10 or later. Wear the watch to bed and start a session before you sleep."],
-  ["Is my sleep data private?", "Yes. It stays on your Apple Watch and iPhone. Nothing is uploaded, shared or sold, and there's no account."]
+  [
+   "How does NightEase detect a nightmare?",
+   "Your Apple Watch watches for the pattern a bad dream often leaves: a climbing heart rate and a stirring body. When it appears, NightEase responds with a gentle haptic."
+  ],
+  [
+   "Will it wake me or my partner?",
+   "It's designed not to. The response is a subtle tap on your wrist, often enough to ease you through the moment without fully waking you, and no phone sound is needed."
+  ],
+  [
+   "What do I need?",
+   "An iPhone with iOS 17 or later, paired with an Apple Watch running watchOS 10 or later. Wear the watch to bed and start a session before you sleep."
+  ],
+  [
+   "Is my sleep data private?",
+   "Yes. It stays on your Apple Watch and iPhone. Nothing is uploaded, shared or sold, and there's no account."
+  ]
  ],
  "chinese-chess": [
-  ["What is Chinese Chess?", "Chinese Chess, or Xiangqi (象棋), is one of the world's oldest strategy games, played on a board with a river and two palaces. This app uses traditional Chinese characters on red and black pieces."],
-  ["Can I play against the computer?", "Yes, at Beginner, Medium or Expert level. You can also play a friend on the same device with pass-and-play."],
-  ["Does it use the full Xiangqi rules?", "Yes: the river, the palace, the flying General, the cannon's jump-capture and all seven piece types with their proper moves."],
-  ["Do I need an internet connection?", "No. The whole game runs on your phone, with no account and no tracking."]
+  [
+   "What is Chinese Chess?",
+   "Chinese Chess, or Xiangqi (象棋), is one of the world's oldest strategy games, played on a board with a river and two palaces. This app uses traditional Chinese characters on red and black pieces."
+  ],
+  [
+   "Can I play against the computer?",
+   "Yes, at Beginner, Medium or Expert level. You can also play a friend on the same device with pass-and-play."
+  ],
+  [
+   "Does it use the full Xiangqi rules?",
+   "Yes: the river, the palace, the flying General, the cannon's jump-capture and all seven piece types with their proper moves."
+  ],
+  [
+   "Do I need an internet connection?",
+   "No. The whole game runs on your phone, with no account and no tracking."
+  ]
  ],
  "fanorona": [
-  ["What is Fanorona?", "Madagascar's national board game: a checkers-like strategy game played there for centuries, with its own style of capture."],
-  ["How do captures work in Fanorona?", "By approach or withdrawal. Move toward an enemy piece to capture it, or move away from one to capture from behind. Every enemy piece in an unbroken line is taken, sometimes in long chains, and captures are compulsory."],
-  ["Can I learn it in the app?", "Yes. There's a full walkthrough built in and a How to Play button whenever you need a refresher."],
-  ["Who can I play against?", "The computer at three difficulty levels, or a friend on the same device. There are no ads and no gambling."]
+  [
+   "What is Fanorona?",
+   "Madagascar's national board game: a checkers-like strategy game played there for centuries, with its own style of capture."
+  ],
+  [
+   "How do captures work in Fanorona?",
+   "By approach or withdrawal. Move toward an enemy piece to capture it, or move away from one to capture from behind. Every enemy piece in an unbroken line is taken, sometimes in long chains, and captures are compulsory."
+  ],
+  [
+   "Can I learn it in the app?",
+   "Yes. There's a full walkthrough built in and a How to Play button whenever you need a refresher."
+  ],
+  [
+   "Who can I play against?",
+   "The computer at three difficulty levels, or a friend on the same device. There are no ads and no gambling."
+  ]
  ],
  "big-things": [
-  ["What does Big Things AU do?", "It plays short narrated stories about the places you're driving past in Australia, automatically, so your only job is to drive."],
-  ["Which places are included?", "105 of Australia's Big Things, such as the Big Banana, the Big Merino and the Big Prawn, plus 42 convict-era heritage sites."],
-  ["Does it work without phone signal?", "Yes. It works offline, which matters in regional Australia. Stories play through your phone or car Bluetooth and pause your music or podcast, then resume it."],
-  ["Can I get directions to a Big Thing?", "Yes. Tap Directions to open turn-by-turn navigation in Google Maps, or ask Siri \"Big Things AU, what's nearby\"."]
+  [
+   "What does Big Things AU do?",
+   "It plays short narrated stories about the places you're driving past in Australia, automatically, so your only job is to drive."
+  ],
+  [
+   "Which places are included?",
+   "105 of Australia's Big Things, such as the Big Banana, the Big Merino and the Big Prawn, plus 42 convict-era heritage sites."
+  ],
+  [
+   "Does it work without phone signal?",
+   "Yes. It works offline, which matters in regional Australia. Stories play through your phone or car Bluetooth and pause your music or podcast, then resume it."
+  ],
+  [
+   "Can I get directions to a Big Thing?",
+   "Yes. Tap Directions to open turn-by-turn navigation in Google Maps, or ask Siri \"Big Things AU, what's nearby\"."
+  ]
  ],
  "lighthouses": [
-  ["What's in Lighthouses of Australia?", "Australia's lighthouses on one map, sorted by distance from you, each with its history read aloud, heritage facts and real visiting information such as access and tours."],
-  ["Does it work offline?", "Yes, completely, so it's useful on the remote coast with no signal."],
-  ["Is it good for road trips?", "Yes. It's made for coastal drives, road trips and grey nomads. You can save favourites to plan your route."],
-  ["Can I use it for navigation at sea?", "No. It's for heritage and tourism interest only, not marine navigation."]
+  [
+   "What's in Lighthouses of Australia?",
+   "Australia's lighthouses on one map, sorted by distance from you, each with its history read aloud, heritage facts and real visiting information such as access and tours."
+  ],
+  [
+   "Does it work offline?",
+   "Yes, completely, so it's useful on the remote coast with no signal."
+  ],
+  [
+   "Is it good for road trips?",
+   "Yes. It's made for coastal drives, road trips and grey nomads. You can save favourites to plan your route."
+  ],
+  [
+   "Can I use it for navigation at sea?",
+   "No. It's for heritage and tourism interest only, not marine navigation."
+  ]
  ],
  "bitecast": [
-  ["What are solunar bite times?", "Windows when fish tend to feed hardest, linked to the moon passing overhead or underfoot (major periods) and to moonrise and moonset (minor periods). BiteCast works them out for exactly where you're standing."],
-  ["Does BiteCast need phone signal?", "No. Everything is calculated on your Apple Watch, so it works on a remote beach, on a boat offshore or in aeroplane mode."],
-  ["Can I see bite times on my watch face?", "Yes. Add the BiteCast complication and it counts down to the next bite window, switching to BITE ON when a window starts."],
-  ["Does it work for saltwater and freshwater?", "Yes, anywhere in the world, fresh or salt water."]
+  [
+   "What are solunar bite times?",
+   "Windows when fish tend to feed hardest, linked to the moon passing overhead or underfoot (major periods) and to moonrise and moonset (minor periods). BiteCast works them out for exactly where you're standing."
+  ],
+  [
+   "Does BiteCast need phone signal?",
+   "No. Everything is calculated on your Apple Watch, so it works on a remote beach, on a boat offshore or in aeroplane mode."
+  ],
+  [
+   "Can I see bite times on my watch face?",
+   "Yes. Add the BiteCast complication and it counts down to the next bite window, switching to BITE ON when a window starts."
+  ],
+  [
+   "Does it work for saltwater and freshwater?",
+   "Yes, anywhere in the world, fresh or salt water."
+  ]
  ],
  "mactap": [
-  ["How does MacTap control my Mac from anywhere?", "It sends commands over SSH through Tailscale's encrypted network, so it works over any internet connection, not just your home Wi-Fi."],
-  ["What can I control?", "More than 50 commands: sleep, lock, restart, volume, media playback, launching apps, emptying the Trash, checking battery and disk space, your Apple Music playlists and 23 internet radio stations."],
-  ["Does it work on Apple Watch?", "Yes. Apple Watch is the main interface, with every command a single tap. The iPhone app gives you the full command library."],
-  ["Is it secure?", "Commands go straight from your device to your Mac through an encrypted tunnel, with no third-party servers, analytics or tracking. Your SSH key stays in the iOS Keychain."]
+  [
+   "How does MacTap control my Mac from anywhere?",
+   "It sends commands over SSH through Tailscale's encrypted network, so it works over any internet connection, not just your home Wi-Fi."
+  ],
+  [
+   "What can I control?",
+   "More than 50 commands: sleep, lock, restart, volume, media playback, launching apps, emptying the Trash, checking battery and disk space, your Apple Music playlists and 23 internet radio stations."
+  ],
+  [
+   "Does it work on Apple Watch?",
+   "Yes. Apple Watch is the main interface, with every command a single tap. The iPhone app gives you the full command library."
+  ],
+  [
+   "Is it secure?",
+   "Commands go straight from your device to your Mac through an encrypted tunnel, with no third-party servers, analytics or tracking. Your SSH key stays in the iOS Keychain."
+  ]
  ],
  "quinn-path-daily": [
-  ["Where do the passages come from?", "Every passage is the author's own, drawn from Quinn Path's books: Forty-Three Days of Fire, Morning Coffee, and Notes from the Cushion and the Kitchen Table."],
-  ["Is there a widget?", "Yes. A Home and Lock Screen widget shows the day's passage, and a gentle notification can arrive at a time you choose."],
-  ["Does it need an account or the internet?", "No. There are no accounts, no tracking and no ads, and it works entirely offline."],
-  ["Can I keep the passages I like?", "Yes. Save the ones that stay with you, and follow a quiet link to the book a passage came from if you want the fuller account."]
+  [
+   "Where do the passages come from?",
+   "Every passage is the author's own, drawn from Quinn Path's books: Forty-Three Days of Fire, Morning Coffee, and Notes from the Cushion and the Kitchen Table."
+  ],
+  [
+   "Is there a widget?",
+   "Yes. A Home and Lock Screen widget shows the day's passage, and a gentle notification can arrive at a time you choose."
+  ],
+  [
+   "Does it need an account or the internet?",
+   "No. There are no accounts, no tracking and no ads, and it works entirely offline."
+  ],
+  [
+   "Can I keep the passages I like?",
+   "Yes. Save the ones that stay with you, and follow a quiet link to the book a passage came from if you want the fuller account."
+  ]
+ ],
+ "fire-lookouts": [
+  [
+   "What's in Fire Lookouts?",
+   "100 historic fire lookout towers across 20 US states on one map, sorted by distance from you, each with its history read aloud and real visiting information."
+  ],
+  [
+   "Can I rent a fire lookout overnight?",
+   "Some can be rented. The app shows which lookouts are rentable, with a link to book."
+  ],
+  [
+   "Does it work offline?",
+   "Yes, completely. It's built for the backcountry, with no signal needed."
+  ],
+  [
+   "Is it safe to visit any time?",
+   "Lookouts sit on exposed summits. Check weather, road and fire-season closures before you travel."
+  ]
+ ],
+ "alpine-huts": [
+  [
+   "What's in Alpine Huts Australia?",
+   "126 historic mountain huts of the Australian Alps across New South Wales, Victoria, the ACT and Tasmania, each with its story read aloud."
+  ],
+  [
+   "Does it work offline?",
+   "Yes, fully. The stories play even deep in the backcountry with no phone signal."
+  ],
+  [
+   "Can it play a hut's story when I arrive?",
+   "Yes. Optionally, a hut's story can start automatically as you arrive."
+  ],
+  [
+   "Which huts are included?",
+   "126 huts, from cattlemen's slab huts and ski-touring shelters to gold-rush relics, including Craigs Hut, Wallaces Hut and Seamans Hut."
+  ]
+ ],
+ "renttax": [
+  [
+   "Who is RentTax for?",
+   "Australian landlords who want their rental-property records straight and ready at tax time."
+  ],
+  [
+   "What does the tax pack include?",
+   "A clean financial-year export in CSV and PDF, with your receipts bundled in, ready for your accountant or myTax."
+  ],
+  [
+   "Do I need an account?",
+   "No. Your records stay on your device, with no account and no sign-in."
+  ],
+  [
+   "Is it tax advice?",
+   "No. RentTax is a record-keeping tool. Always confirm your tax position with a registered tax agent or the ATO."
+  ]
  ]
 }

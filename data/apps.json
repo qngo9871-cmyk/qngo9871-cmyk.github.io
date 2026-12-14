@@ -391,5 +391,81 @@
    "4.jpg",
    "5.jpg"
   ]
+ },
+ {
+  "slug": "fire-lookouts",
+  "id": "6785225530",
+  "category": "Travel & Outdoors",
+  "name": "Fire Lookouts: Towers & Map",
+  "short_name": "Fire Lookouts",
+  "subtitle": "History, map & rental guide",
+  "description": "Most maps show you a dot. This one tells you who watched for smoke from up there.\n\nFire Lookouts is an offline guide to America's historic fire lookout towers — the mountaintop cabins where rangers, poets and volunteers have scanned the horizon for a century. Every lookout with its own story, narrated aloud, and how to reach it.\n\n• Hear each lookout's history read aloud — narrated at every tower\n• 100 lookouts across 20 states, on one map, sorted by distance to you\n• See which lookouts you can rent overnight, with a link to book\n• Real visiting info — drive-up or hike-in, elevation and access\n• Auto-play a lookout's story as you arrive — optional, hands-free\n• Works completely offline — built for the backcountry\n\nTry every lookout free for 7 days, then a one-time unlock keeps the full national collection — no subscription.\n\nCheck weather, road and fire-season closures before you travel — lookouts sit on exposed summits.",
+  "price": 0.0,
+  "formatted_price": "Free",
+  "genre": "Travel",
+  "url": "https://apps.apple.com/us/app/id6785225530",
+  "privacy": "https://qngo9871-cmyk.github.io/fire-lookouts-legal/privacy.html",
+  "support": "https://qngo9871-cmyk.github.io/fire-lookouts-legal/support.html",
+  "mac": false,
+  "watch": false,
+  "short": null,
+  "shots": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg",
+   "4.jpg",
+   "5.jpg"
+  ]
+ },
+ {
+  "slug": "alpine-huts",
+  "id": "6785843105",
+  "category": "Travel & Outdoors",
+  "name": "Alpine Huts Australia",
+  "short_name": "Alpine Huts Australia",
+  "subtitle": "High Country Hut History",
+  "description": "Discover 126 of the historic mountain huts of the Australian Alps — the cattlemen's slab huts, ski-touring shelters, gold-rush relics and snow-survival refuges scattered across Kosciuszko, Namadgi, the Victorian high country and the Tasmanian highlands. Tap any hut on the map to hear its story read aloud: who built it, what it sheltered, the fires it survived, and what stands today.\n\nEverything works fully offline, so the stories play even deep in the backcountry where there's no phone signal — on a high-country drive, a 4WD track, or a long walk in to a snow-gum hut. Browse all 126 across New South Wales, Victoria, the ACT and Tasmania, see how to reach each one, and let a hut's story begin automatically as you arrive.\n\n• 126 huts, mapped with GPS — find the nearest one\n• Original narrated histories for every hut\n• Fully offline — no signal needed, ever\n• Auto-play a hut's story as you arrive (optional)\n• Save your favourites for trip planning\n\nTry all 126 huts free for 7 days, including Craigs Hut, Wallaces Hut and Seamans Hut. One simple unlock then keeps the full collection — no subscription, ever.",
+  "price": 0.0,
+  "formatted_price": "Free",
+  "genre": "Travel",
+  "url": "https://apps.apple.com/au/app/id6785843105",
+  "privacy": "https://qngo9871-cmyk.github.io/alpine-huts-legal/privacy.html",
+  "support": "https://qngo9871-cmyk.github.io/alpine-huts-legal/support.html",
+  "mac": false,
+  "watch": false,
+  "short": null,
+  "shots": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg",
+   "4.jpg",
+   "5.jpg",
+   "6.jpg"
+  ]
+ },
+ {
+  "slug": "renttax",
+  "id": "6782839398",
+  "category": "Money & Tools",
+  "name": "RentTax: Landlord Tax AU",
+  "short_name": "RentTax",
+  "subtitle": "Rental expenses & ATO tax pack",
+  "description": "RentTax is the simple way for Australian landlords to keep rental-property records straight and be ready at tax time.\n\nRecord your rental income and expenses all year, and when it's time to lodge, export a clean financial-year tax pack — CSV and PDF, with your receipts bundled in — ready for your accountant or myTax.\n\nBuilt for Australia:\n• Financial year runs 1 July – 30 June, the way the ATO expects.\n• Categories that match rental deductions — council rates, water, strata/body corporate, land tax, mortgage interest, repairs, agent fees, depreciation and more.\n• Per-property profit & loss so you can see how each rental is tracking.\n• Lifetime cost-base register to help with capital gains when you sell.\n\nSimple and private:\n• Add expenses by hand, or snap a receipt and let AI fill in the supplier, date, amount and category for you.\n• Your records stay on your device — no account, no sign-in. (Receipt text is sent securely for AI reading; nothing else leaves your device, and you can enter receipts manually instead.)\n• 15 AI receipt scans included; the one-time unlock makes them unlimited.\n• No ads.\n\nTry everything free for 7 days. A one-time in-app purchase then keeps recording and tax-pack export open — there is no subscription. Anything you've already recorded stays readable.\n\nRentTax is a record-keeping tool, not tax advice. Always confirm your tax position with a registered tax agent or the ATO.",
+  "price": 0.0,
+  "formatted_price": "Free",
+  "genre": "Finance",
+  "url": "https://apps.apple.com/au/app/id6782839398",
+  "privacy": "https://qngo9871-cmyk.github.io/renttax-legal/privacy.html",
+  "support": "https://qngo9871-cmyk.github.io/renttax-legal/support.html",
+  "mac": false,
+  "watch": false,
+  "short": null,
+  "shots": [
+   "1.jpg",
+   "2.jpg",
+   "3.jpg",
+   "4.jpg",
+   "5.jpg"
+  ]
  }
 ]
