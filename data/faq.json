@@ -340,5 +340,59 @@
    "Is it tax advice?",
    "No. RentTax is a record-keeping tool. Always confirm your tax position with a registered tax agent or the ATO."
   ]
+ ],
+ "sam-loc": [
+  [
+   "How do you play Sâm Lốc?",
+   "Each of 4 players gets 10 cards. Beat the last play with a higher single, pair, triple or same-suit straight, or pass. Four of a kind is a bomb. Empty your hand first to win the round."
+  ],
+  [
+   "What is Tới Trắng?",
+   "An instant win: if your opening 10 cards form a Dragon Straight, Four 2s, an all-one-colour hand, Three Triples or Five Pairs, you win before a card is played."
+  ],
+  [
+   "Can I play in Vietnamese?",
+   "Yes. The app is fully bilingual, and you can switch between English and Tiếng Việt at any time."
+  ],
+  [
+   "Does it need the internet or have ads?",
+   "No. It works completely offline, with no ads, no chips and no in-app purchases. One purchase includes everything."
+  ]
+ ],
+ "co-ca-ngua": [
+  [
+   "What is Cờ Cá Ngựa?",
+   "The Vietnamese horse-race board game, a member of the Ludo and Pachisi family. Race all 4 of your horses around the board and home before anyone else."
+  ],
+  [
+   "How do you capture a horse?",
+   "Land exactly on a cell held by an opponent's horse to send it back to their yard. They need another 6 to bring it out again. 8 safe cells protect horses from capture."
+  ],
+  [
+   "Can friends play together?",
+   "Yes. Play solo against 3 AI opponents on Easy, Normal or Hard, or pass and play with up to 4 people on one device."
+  ],
+  [
+   "Does it need the internet or have ads?",
+   "No. It works completely offline, with no ads and no in-app purchases. One purchase includes everything."
+  ]
+ ],
+ "bau-cua": [
+  [
+   "How do you play Bầu Cua Tôm Cá?",
+   "Predict one or more of the six symbols (gourd, crab, shrimp, fish, rooster and deer), then shake the bowl and see how the three dice land."
+  ],
+  [
+   "How does scoring work?",
+   "Each die that matches a symbol you picked earns 10 points. Your score only ever goes up."
+  ],
+  [
+   "Is it gambling?",
+   "No. There is nothing to bet and nothing to lose. Points have no cash value and can't be bought."
+  ],
+  [
+   "Does it need the internet or have ads?",
+   "No. It works completely offline, with no ads and no in-app purchases. One purchase includes everything."
+  ]
  ]
 }
