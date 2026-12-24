@@ -82,6 +82,7 @@ def head(title, desc, url, image, extra=""):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="p:domain_verify" content="f4f49da29c6f645135b0f080ef1d6b20"/>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
